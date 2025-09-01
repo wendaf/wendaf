@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=wendaf" alt="wendaf" /></a> </p>
 
-- 🔭 I’m currently working on [MBM](https://www.monbeaumarche.fr)
+- 🔭 I’m currently working at [Primelis](https://www.primelis.com)
 
 - ⚙️ I’m currently working with **Vue 3**, **Capacitor**, and **Laravel**
 
