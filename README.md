@@ -7,7 +7,7 @@
 
 - 🔭 I’m currently working at [Primelis](https://www.primelis.com)
 
-- ⚙️ I’m currently working with **Vue 3**, **Capacitor**, and **Laravel**
+- ⚙️ I’m currently working with **Next.js**, **Shadcn**, and **Symfony**
 
 - 🎓 I graduated with a Master's degree in Computer Science from [ETNA](https://etna.io) in 2024
 
