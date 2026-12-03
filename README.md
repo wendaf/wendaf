@@ -32,7 +32,7 @@ J'aime concevoir des applications web modernes, fiables et accessibles, du choix
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=wendaf&show_icons=true&theme=transparent&hide_border=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs?username=wendaf&layout=compact&theme=transparent&hide_border=true" />
+<img height="180em" src="./profile/stats.svg" />
+<img height="180em" src="./profile/top-langs.svg" />
 
 </div>
