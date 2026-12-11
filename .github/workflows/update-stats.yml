@@ -26,7 +26,7 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: top-langs
-          options: username=wendaf&layout=compact&langs_count=8&theme=transparent&hide_border=true
+          options: username=wendaf&layout=compact&langs_count=8&exclude_repo=${{ secrets.LANGS_EXCLUDE }}&theme=transparent&hide_border=true
           path: profile/top-langs.svg
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
 
