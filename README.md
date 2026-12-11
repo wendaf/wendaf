@@ -2,7 +2,7 @@
 
 # Charles Beasse 👋
 
-**Full-Stack Developer · Paris, France**
+**Full-Stack Developer · Web, Mobile & Desktop · Paris, France**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Charles_Beasse-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/charles-beasse)
 [![Profile views](https://komarev.com/ghpvc/?username=wendaf&style=for-the-badge&color=0e75b6)](https://github.com/wendaf)
@@ -16,15 +16,14 @@ Je suis développeur Full-Stack diplômé d'un Master en informatique à [ETNA](
 J'aime concevoir des applications web modernes, fiables et accessibles, du choix des technologies à l'expérience utilisateur finale.
 
 - 💼 **Actuellement :** développeur chez [Primelis](https://www.primelis.com)
-- 🛠️ **Stack principale :** Next.js, React, Symfony, TypeScript
+- 🛠️ **Stack principale :** Next.js, React, React Native (Expo), Symfony, TypeScript, Rust
 - 🌱 **En apprentissage continu :** architecture logicielle, performance et nouveaux outils web
-- 📬 **Contact :** [LinkedIn](https://linkedin.com/in/charles-beasse)
 
 ## Technologies
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,php,symfony,html,css,tailwind,docker,git,postgres,mysql" />
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,php,symfony,rust,html,css,tailwind,docker,git,postgres,mysql" />
 
 </div>
 
