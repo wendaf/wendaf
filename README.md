@@ -4,7 +4,7 @@
 
 **Full-Stack Developer · Web, Mobile & Desktop · Paris, France**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Charles_Beasse-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/charles-beasse)
+[![LinkedIn](./profile/linkedin.svg)](https://linkedin.com/in/charles-beasse)
 [![Profile views](https://komarev.com/ghpvc/?username=wendaf&style=for-the-badge&color=0e75b6)](https://github.com/wendaf)
 
 </div>
